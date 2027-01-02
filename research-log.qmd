@@ -2,7 +2,7 @@
 title: "Research Log"
 ---
 
-This page records the **public, non-sensitive track** of my biweekly research meetings: what was proposed, what was agreed, and what the next step is. Original slides, formulas under development, and full minutes are kept in a **private, version-controlled archive**; only entries approved for release appear here.
+Records:
 
 ## Entry format
 
