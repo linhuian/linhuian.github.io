@@ -15,8 +15,6 @@ Seismic isolation protects bridges by lengthening their periods and dissipating 
 - **Sampling-based baselines** (MCMC / TMCMC) for benchmarking posterior accuracy;
 - Evaluation on a **seismically isolated bridge model** under realistic ground-motion excitation.
 
-*Manuscript submitted (November 2026). Code and data will be released upon publication.*
-
 ## Methods I work with
 
 Variational inference · Monte Carlo methods (MCMC, TMCMC) · Variational autoencoders · Deep-learning surrogates · Reinforcement learning · Uncertainty quantification · Structural dynamics · Seismic reliability analysis
