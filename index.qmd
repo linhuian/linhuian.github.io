@@ -1,0 +1,32 @@
+---
+title: "Huian Lin"
+---
+
+::: {.hero}
+![Huian Lin](assets/img/profile.jpg){.profile-photo}
+
+Doctoral researcher working at the intersection of **machine learning** and **structural / earthquake engineering**: neural-network-based Bayesian inference, variational Monte Carlo, and uncertainty quantification for nonlinear structural systems.
+:::
+
+## Research interests
+
+Machine learning · Deep learning · Reinforcement learning · Uncertainty quantification · Solid and structural mechanics · Seismic reliability
+
+## News
+
+- **2026-11** — Journal manuscript on surrogate-assisted amortized variational inference for seismic parameter identification submitted (under review).
+- **2026** — Conference paper *Neural Network with Variational Monte Carlo for Bayesian Inference and Response Estimation of Nonlinear Systems* published in the proceedings of ISRERM 2026; [PDF available via HUSCAP](https://eprints.lib.hokudai.ac.jp/repo/huscap/all/100426/C000016_1.pdf).
+
+## What you will find here
+
+| Section | Content |
+|---------|---------|
+| [Research](research.qmd) | Current directions and ongoing projects |
+| [Publications](publications.qmd) | Peer-reviewed and submitted work |
+| [Talks](talks.qmd) | Conference and seminar presentations |
+| [Research Log](research-log.qmd) | Brief, non-sensitive summaries of biweekly research meetings |
+
+## Contact
+
+- Email: <linhuian.lha@gmail.com>
+- GitHub: [github.com/linhuian](https://github.com/linhuian)

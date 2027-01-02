@@ -1,0 +1,24 @@
+---
+title: "CV"
+---
+
+<div class="cv-actions">
+<button class="btn btn-outline-primary btn-sm" onclick="window.print()">Print this page (PDF)</button>
+</div>
+
+## Education
+
+- **PhD in Engineering** (in progress) — research on machine-learning-based Bayesian inference for seismic structural systems. *(Affiliation withheld for privacy.)*
+
+## Research interests
+
+Machine learning · Deep learning · Reinforcement learning · Uncertainty quantification · Solid and structural mechanics
+
+## Publications
+
+- **Lin, H.**, et al. (2026). Neural Network with Variational Monte Carlo for Bayesian Inference and Response Estimation of Nonlinear Systems. *Proc. 10th Int. Symp. on Reliability Engineering and Risk Management (ISRERM 2026)*. [PDF](https://eprints.lib.hokudai.ac.jp/repo/huscap/all/100426/C000016_1.pdf)
+- **Lin, H.**, et al. (2026). Surrogate-Assisted Amortized Variational Inference for Seismic Parameter Identification of Nonlinear Structural Systems. *Under review*.
+
+## Skills
+
+- Programming: MATLAB, Python

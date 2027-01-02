@@ -1,0 +1,22 @@
+---
+title: "Research"
+---
+
+## Overview
+
+My research develops **amortized Bayesian inference methods** for nonlinear structural and seismic systems: replacing sampling-heavy posterior estimation with neural surrogates that can identify structural parameters and estimate responses in real time.
+
+## Current project — Real-time Bayesian inference for seismically isolated bridges
+
+Seismic isolation protects bridges by lengthening their periods and dissipating energy, but identifying the resulting nonlinear system parameters from measured responses remains computationally demanding, especially when inference must keep pace with incoming monitoring data. This project combines:
+
+- **Neural-network-based variational Monte Carlo (NN-VMC)** for Bayesian parameter inference;
+- **Surrogate-assisted amortized variational inference** trained to map measured responses directly to posterior parameter estimates;
+- **Sampling-based baselines** (MCMC / TMCMC) for benchmarking posterior accuracy;
+- Evaluation on a **seismically isolated bridge model** under realistic ground-motion excitation.
+
+*Manuscript submitted (November 2026). Code and data will be released upon publication.*
+
+## Methods I work with
+
+Variational inference · Monte Carlo methods (MCMC, TMCMC) · Variational autoencoders · Deep-learning surrogates · Reinforcement learning · Uncertainty quantification · Structural dynamics · Seismic reliability analysis

@@ -1,0 +1,42 @@
+project:
+  type: website
+
+website:
+  title: "Huian Lin"
+  description: "Doctoral researcher - machine learning, structural dynamics, and uncertainty quantification"
+  site-url: https://huianlin.com
+  favicon: assets/img/favicon.png
+  open-graph: true
+  navbar:
+    title: "Huian Lin"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: talks.qmd
+        text: Talks
+      - href: research-log.qmd
+        text: Research Log
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: envelope
+        href: mailto:linhuian.lha@gmail.com
+      - icon: github
+        href: https://github.com/linhuian
+  page-footer:
+    left: "© 2027 Huian Lin · All rights reserved"
+    right:
+      - icon: github
+        href: https://github.com/linhuian
+
+format:
+  html:
+    theme: litera
+    css: styles.css
+    toc: false
+    fontsize: "16px"
+    link-external-newwindow: true

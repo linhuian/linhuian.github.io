@@ -1,0 +1,20 @@
+---
+title: "Research Log"
+---
+
+This page records the **public, non-sensitive track** of my biweekly research meetings: what was proposed, what was agreed, and what the next step is. Original slides, formulas under development, and full minutes are kept in a **private, version-controlled archive**; only entries approved for release appear here.
+
+## Entry format
+
+Each entry follows a fixed structure so that the timeline can be cited precisely later:
+
+| Field | Content |
+|--------|---------|
+| Date | Meeting date (ISO format, e.g. 2027-01-05) |
+| Topic | One-line subject of my proposal |
+| Outcome | What was verified or agreed with collaborators |
+| Status | Discussed / Verified / Submitted / Published |
+
+## Entries
+
+*(The first entry will appear here after the next meeting.)*

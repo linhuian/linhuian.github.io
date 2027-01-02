@@ -1,0 +1,19 @@
+---
+title: "Publications"
+---
+
+## Conference proceedings
+
+::: {.pub-entry}
+**Lin, H.**, & Kitahara, T. (2026). Neural Network with Variational Monte Carlo for Bayesian Inference and Response Estimation of Nonlinear Systems. *Proceedings of the 10th International Symposium on Reliability Engineering and Risk Management (ISRERM 2026)*.
+
+[PDF (HUSCAP)](https://eprints.lib.hokudai.ac.jp/repo/huscap/all/100426/C000016_1.pdf) · [Record](https://eprints.lib.hokudai.ac.jp/repo/huscap/all/100426/) · [ResearchGate](https://www.researchgate.net/publication/415340776_Neural_Network_with_Variational_Monte_Carlo_for_Bayesian_Inference_and_Response_Estimation_of_Nonlinear_Systems)
+:::
+
+## Journal articles (under review)
+
+::: {.pub-entry}
+**Lin, H.**, et al. (2026). Surrogate-Assisted Amortized Variational Inference for Seismic Parameter Identification of Nonlinear Structural Systems. *Under review* (submitted November 2026).
+
+*The full author list and journal details will be updated upon acceptance. Code will be released together with the published article.*
+:::
