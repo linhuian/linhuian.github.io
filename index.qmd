@@ -15,7 +15,7 @@ Machine learning · Deep learning · Reinforcement learning · Uncertainty quant
 ## News
 
 - **2026-11** — Journal manuscript on surrogate-assisted amortized variational inference for seismic parameter identification submitted (under review).
-- **2026** — Conference paper *Neural Network with Variational Monte Carlo for Bayesian Inference and Response Estimation of Nonlinear Systems* published in the proceedings of ISRERM 2026; [PDF available via HUSCAP](https://eprints.lib.hokudai.ac.jp/repo/huscap/all/100426/C000016_1.pdf).
+- **2026-7** — Conference paper *Neural Network with Variational Monte Carlo for Bayesian Inference and Response Estimation of Nonlinear Systems* published in the proceedings of ISRERM 2026; [PDF](https://eprints.lib.hokudai.ac.jp/repo/huscap/all/100426/C000016_1.pdf).
 
 ## What you will find here
 
