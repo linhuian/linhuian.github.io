@@ -24,7 +24,7 @@ Machine learning · Deep learning · Reinforcement learning · Uncertainty quant
 | [Research](research.qmd) | Current directions and ongoing projects |
 | [Publications](publications.qmd) | Peer-reviewed and submitted work |
 | [Talks](talks.qmd) | Conference and seminar presentations |
-| [Research Log](research-log.qmd) | Brief, non-sensitive summaries of biweekly research meetings |
+| [Research Log](research-log.qmd) | Brief, summaries of biweekly research meetings |
 
 ## Contact
 
