@@ -10,9 +10,9 @@ Each entry follows a fixed structure so that the timeline can be cited precisely
 
 | Field | Content |
 |--------|---------|
-| Date | Meeting date |
-| Topic | One-line subject of my proposal |
-| Outcome | What was verified or agreed with collaborators |
+| Date | - |
+| Topic | - |
+| Outcome | - |
 | Status | Discussed / Verified / Submitted / Published |
 
 ## Entries
