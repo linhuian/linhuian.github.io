@@ -8,7 +8,7 @@ title: "CV"
 
 ## Education
 
-- **PhD in Engineering** (in progress) — research on machine-learning-based Bayesian inference for seismic structural systems. *(Affiliation withheld for privacy.)*
+- **PhD in Engineering** (in progress) — research on machine-learning-based Bayesian inference for seismic structural systems.
 
 ## Research interests
 
