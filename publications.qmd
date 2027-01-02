@@ -10,7 +10,7 @@ title: "Publications"
 [PDF (HUSCAP)](https://eprints.lib.hokudai.ac.jp/repo/huscap/all/100426/C000016_1.pdf) · [Record](https://eprints.lib.hokudai.ac.jp/repo/huscap/all/100426/) · [ResearchGate](https://www.researchgate.net/publication/415340776_Neural_Network_with_Variational_Monte_Carlo_for_Bayesian_Inference_and_Response_Estimation_of_Nonlinear_Systems)
 :::
 
-## Journal articles (under review)
+## Journal articles 
 
 ::: {.pub-entry}
 **Lin, H.**, et al. (2026). Surrogate-Assisted Amortized Variational Inference for Seismic Parameter Identification of Nonlinear Structural Systems. *Under review* (submitted November 2026).
