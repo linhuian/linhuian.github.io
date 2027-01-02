@@ -9,6 +9,7 @@ My research develops **amortized Bayesian inference methods** for nonlinear stru
 ## Current project 
 
 1. Real-time Bayesian inference for seismically isolated bridges
+
 Seismic isolation protects bridges by lengthening their periods and dissipating energy, but identifying the resulting nonlinear system parameters from measured responses remains computationally demanding, especially when inference must keep pace with incoming monitoring data. This project combines:
 
 - **Neural-network-based variational Monte Carlo (NN-VMC)** for Bayesian parameter inference;
